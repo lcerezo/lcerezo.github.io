@@ -42,6 +42,7 @@ robots: noindex
 - **Wiring harness.** Previous owner said it was replaced; I see signs of rodent nesting, which may be why. No electrical gremlins or symptoms; drives fine and pulls strong. Please give the wiring a look.
 - **White powder** on the intake / air-flow sensor and on a bracket near the front frame, with rust beside it. What is it (road brine, rodent residue, repellent)? Clean if safe; check the rust.
 - **Coolant expansion tank** is yellowed, with residue at the cap and seams. Known weak point on this model. Inspect and recommend. If replacing: is OEM/OEM+ enough for spirited driving, or aluminum?
+- **Power steering pump** shows some seeping. Inspect and recommend.
 
 ## Questions
 
