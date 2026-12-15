@@ -16,7 +16,7 @@ robots: noindex
 
 <p class="mm-kicker">For Coyote Motors, Boulder · December 2026</p>
 <h1 class="mm-heading">2006 Mazda MX-5 Miata Grand Touring</h1>
-<p class="mm-sub">Bought December 14, 2026. One family since new, dealer-serviced most of its life. Requesting a post-purchase inspection, fluids as needed, and recommendations. <a href="#photos">Photos</a> and the <a href="#service-history">full CARFAX</a> are below.</p>
+<p class="mm-sub">Bought December 14, 2026. One family since new, dealer-serviced most of its life. Requesting a post-purchase inspection, fluids as needed, and recommendations. <a href="#photos">Photos</a> and the <a href="#service-history">full CARFAX and dealer service history</a> are below.</p>
 
 <div class="mm-subject">
   <p class="mm-subject-label">The car</p>
@@ -66,6 +66,8 @@ Per McDonald Mazda North: no deferred service on their records, and a heating co
 ## Service history
 
 **[Full CARFAX report (PDF)]({{ "https://dlt23dunpqfwk.cloudfront.net/antfarm/miata/docs/carfax-2006-mx5-2026-12-13.pdf" }})** — no accidents or damage, clean title, 2 owners (same family), 18 service records, nearly all at McDonald Mazda North in Longmont.
+
+**[Full McDonald Mazda North service history (PDF)](https://dlt23dunpqfwk.cloudfront.net/antfarm/miata/docs/mcdonald-service-history-2026-12-15.pdf)** — every repair-order line, 2018–2026.
 
 | Date | Miles | Work (McDonald Mazda North unless noted) |
 |---|---:|---|
