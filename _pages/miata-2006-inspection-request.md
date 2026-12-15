@@ -33,7 +33,7 @@ robots: noindex
 ## Requested
 
 1. **Full post-purchase inspection.**
-2. **Fluids as needed.** Oil and coolant done 11/17/2026. Brake fluid last flushed 2017. No record of transmission or differential (LSD) oil. Check clutch hydraulics and power steering.
+2. **Fluids as needed.** Oil and coolant done 11/17/2026; brake fluid and manual-transmission fluid 01/2024. No record of differential (LSD) oil. Check clutch hydraulics and power steering.
 3. **Recommendations,** prioritized (now / soon / can wait), with rough costs.
 
 Per McDonald Mazda North: no deferred service on their records, and a heating concern was diagnosed and repaired at the most recent visit.
@@ -67,14 +67,19 @@ Per McDonald Mazda North: no deferred service on their records, and a heating co
 
 **[Full CARFAX report (PDF)]({{ "https://dlt23dunpqfwk.cloudfront.net/antfarm/miata/docs/carfax-2006-mx5-2026-12-13.pdf" }})** — no accidents or damage, clean title, 2 owners (same family), 18 service records, nearly all at McDonald Mazda North in Longmont.
 
-| Date | Miles | Work |
+| Date | Miles | Work (McDonald Mazda North unless noted) |
 |---|---:|---|
-| 07/2017 | 39,269 | Front brakes, brake fluid flush |
-| 12/2019 | 61,136 | Spark plugs, air filter, tires |
-| 2015–2026 | — | Oil and filter roughly yearly at McDonald Mazda North |
-| 11/17/2026 | 74,846 | Oil and filter, coolant flush, tire rotation |
+| 11/17/2026 | 74,846 | Coolant service, oil and filter, tire rotation, multi-point inspection |
+| 06/01/2026 | 74,281 | 4-wheel alignment, balance, 5k service |
+| 11/27/2024 | 72,428 | Concern diagnosed, fluid-leak repair, coolant service |
+| 10/29/2024 | 72,383 | Brake pads + rotor resurface, spark plugs, coolant service, oil |
+| 01/24/2024 | 70,526 | **Brake fluid exchange, manual transmission fluid**, fuel injection service, oil |
+| 10/04/2022 | 68,299 | 65k service |
+| 12/18/2019 | 61,136 | 60k service, rear brakes, 4 tires |
+| 07/2017 | 39,269 | Front brakes, brake fluid flush (Brakes Plus) |
+| 2015–2026 | — | Oil and filter roughly yearly |
 
-Not in the record: transmission oil, differential oil, timing chain or tensioner, clutch hydraulics.
+Not in the record: differential (LSD) oil, clutch hydraulics, power steering fluid, timing chain or tensioner.
 
 Thanks,
 Luis
