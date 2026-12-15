@@ -8,6 +8,8 @@ robots: noindex
 
 <link rel="stylesheet" href="/assets/css/miata-market.css">
 
+<div aria-hidden="true" style="position:fixed;inset:0;z-index:-1;pointer-events:none;background:url(/assets/images/miata-watermark.svg) repeat;background-size:640px 260px;"></div>
+
 {% assign cdn = "https://dlt23dunpqfwk.cloudfront.net/antfarm/miata-2006-inspection" %}
 
 <img src="{{ cdn }}/driveway.jpg" alt="The Copper Red 2006 MX-5 Grand Touring, top down, parked on a driveway" style="display:block;width:100%;height:auto;border-radius:6px;margin:0 0 1.2em;">
