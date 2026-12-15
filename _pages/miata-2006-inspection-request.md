@@ -42,7 +42,7 @@ robots: noindex
 - **Wiring harness.** Previous owner said it was replaced; I see signs of rodent nesting, which may be why. No electrical gremlins or symptoms; drives fine and pulls strong. Please give the wiring a look.
 - **White powder** on the intake / air-flow sensor and on a bracket near the front frame, with rust beside it. What is it (road brine, rodent residue, repellent)? Clean if safe; check the rust.
 - **Coolant expansion tank** is yellowed, with residue at the cap and seams. Known weak point on this model. Inspect and recommend. If replacing: is OEM/OEM+ enough for spirited driving, or aluminum?
-- **Power steering pump** shows some seeping. Inspect and recommend.
+- **Power steering pump** shows some seeping (photo below). Inspect and recommend.
 
 ## Questions
 
@@ -55,6 +55,7 @@ robots: noindex
 <div class="mm-gallery" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:1em 0 2em;">
   <figure style="margin:0"><a href="{{ cdn }}/coolant-tank-top.jpg"><img src="{{ cdn }}/coolant-tank-top.jpg" alt="Coolant expansion tank from above: yellowed plastic with crusty residue around the cap and seams" loading="lazy" style="width:100%;height:auto"></a><figcaption class="mm-footnote">Coolant expansion tank: yellowed, residue around the cap and seams.</figcaption></figure>
   <figure style="margin:0"><a href="{{ cdn }}/coolant-tank-backlit.jpg"><img src="{{ cdn }}/coolant-tank-backlit.jpg" alt="Coolant expansion tank lit from behind with a flashlight, showing staining near the bottom" loading="lazy" style="width:100%;height:auto"></a><figcaption class="mm-footnote">Same tank, backlit: staining low on the tank.</figcaption></figure>
+  <figure style="margin:0"><a href="{{ cdn }}/power-steering-pump.jpg"><img src="{{ cdn }}/power-steering-pump.jpg" alt="Power steering fluid reservoir on the pump, with oily seepage and grime around the cap and down the reservoir" loading="lazy" style="width:100%;height:auto"></a><figcaption class="mm-footnote">Power steering pump/reservoir: seepage and grime around the cap and reservoir.</figcaption></figure>
   <figure style="margin:0"><a href="{{ cdn }}/white-powder-intake-maf.jpg"><img src="{{ cdn }}/white-powder-intake-maf.jpg" alt="White powdery residue on the intake tube and mass air flow sensor" loading="lazy" style="width:100%;height:auto"></a><figcaption class="mm-footnote">White powder on the intake and air-flow sensor.</figcaption></figure>
   <figure style="margin:0"><a href="{{ cdn }}/white-powder-front-bracket.jpg"><img src="{{ cdn }}/white-powder-front-bracket.jpg" alt="Heavy white residue on a bracket near the front frame, with flaky rust and debris on the metal next to it" loading="lazy" style="width:100%;height:auto"></a><figcaption class="mm-footnote">White powder on a bracket near the front frame, with rust and debris beside it.</figcaption></figure>
   <figure style="margin:0"><a href="{{ cdn }}/rear-bumper.jpg"><img src="{{ cdn }}/rear-bumper.jpg" alt="Rear of the car with plates removed, showing minor scuffs on the bumper" loading="lazy" style="width:100%;height:auto"></a><figcaption class="mm-footnote">Rear, as delivered: minor bumper scuffs.</figcaption></figure>
