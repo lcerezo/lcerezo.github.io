@@ -1,0 +1,72 @@
+---
+title: "2006 MX-5 Grand Touring — inspection request for Coyote Motors"
+permalink: /miata-2006-inspection-request/
+author: Luis
+sitemap: false
+robots: noindex
+---
+
+<link rel="stylesheet" href="/assets/css/miata-market.css">
+
+{% assign cdn = "https://dlt23dunpqfwk.cloudfront.net/antfarm/miata-2006-inspection" %}
+
+<p class="mm-kicker">For Coyote Motors, Boulder · December 2026</p>
+<h1 class="mm-heading">2006 Mazda MX-5 Miata Grand Touring</h1>
+<p class="mm-sub">Bought December 14, 2026. One family since new, dealer-serviced most of its life. Requesting a post-purchase inspection, fluids as needed, and recommendations. <a href="#photos">Photos</a> and the <a href="#service-history">full CARFAX</a> are below.</p>
+
+<div class="mm-subject">
+  <p class="mm-subject-label">The car</p>
+  <dl class="mm-subject-grid">
+    <div><dt>Model</dt><dd>2006 MX-5 Grand Touring (NC1)</dd></div>
+    <div><dt>Engine / gearbox</dt><dd>2.0L, 6-speed manual</dd></div>
+    <div><dt>Mileage</dt><dd>~75,000</dd></div>
+    <div><dt>Color</dt><dd>Copper Red Mica / Saddle Tan leather</dd></div>
+    <div><dt>Options</dt><dd>Suspension Package (limited-slip, Bilsteins) · Premium Package 2 (xenon HIDs, DSC/traction control, keyless entry)</dd></div>
+    <div><dt>VIN</dt><dd class="mm-vin">JM1NC25F760110106</dd></div>
+  </dl>
+</div>
+
+## Requested
+
+1. **Full post-purchase inspection.**
+2. **Fluids as needed.** Oil and coolant done 11/17/2026. Brake fluid last flushed 2017. No record of transmission or differential (LSD) oil. Check clutch hydraulics and power steering.
+3. **Recommendations,** prioritized (now / soon / can wait), with rough costs.
+
+## Customer states
+
+- **No trouble codes** (DTCs) on an OBD-II scan.
+- **Wiring harness.** Previous owner said it was replaced; I see signs of rodent nesting, which may be why. No electrical gremlins or symptoms; drives fine and pulls strong. Please give the wiring a look.
+- **White powder** on the intake / air-flow sensor and on a bracket near the front frame, with rust beside it. What is it (road brine, rodent residue, repellent)? Clean if safe; check the rust.
+- **Coolant expansion tank** is yellowed, with residue at the cap and seams. Known weak point on this model. Inspect and recommend. If replacing: is OEM/OEM+ enough for spirited driving, or aluminum?
+
+## Questions
+
+- **Lowering springs** for the lower "euro" look: estimate and spring recommendation. OK on the factory Bilsteins, or replace the shocks too?
+- **Hella Supertone horns:** estimate. It may be the biggest Miata, but it's still small on I-70. I need more power behind the meep meep.
+- **Anything else** you'd recommend.
+
+## Photos
+
+<div class="mm-gallery" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:1em 0 2em;">
+  <figure style="margin:0"><a href="{{ cdn }}/coolant-tank-top.jpg"><img src="{{ cdn }}/coolant-tank-top.jpg" alt="Coolant expansion tank from above: yellowed plastic with crusty residue around the cap and seams" loading="lazy" style="width:100%;height:auto"></a><figcaption class="mm-footnote">Coolant expansion tank: yellowed, residue around the cap and seams.</figcaption></figure>
+  <figure style="margin:0"><a href="{{ cdn }}/coolant-tank-backlit.jpg"><img src="{{ cdn }}/coolant-tank-backlit.jpg" alt="Coolant expansion tank lit from behind with a flashlight, showing staining near the bottom" loading="lazy" style="width:100%;height:auto"></a><figcaption class="mm-footnote">Same tank, backlit: staining low on the tank.</figcaption></figure>
+  <figure style="margin:0"><a href="{{ cdn }}/white-powder-intake-maf.jpg"><img src="{{ cdn }}/white-powder-intake-maf.jpg" alt="White powdery residue on the intake tube and mass air flow sensor" loading="lazy" style="width:100%;height:auto"></a><figcaption class="mm-footnote">White powder on the intake and air-flow sensor.</figcaption></figure>
+  <figure style="margin:0"><a href="{{ cdn }}/white-powder-front-bracket.jpg"><img src="{{ cdn }}/white-powder-front-bracket.jpg" alt="Heavy white residue on a bracket near the front frame, with flaky rust and debris on the metal next to it" loading="lazy" style="width:100%;height:auto"></a><figcaption class="mm-footnote">White powder on a bracket near the front frame, with rust and debris beside it.</figcaption></figure>
+  <figure style="margin:0"><a href="{{ cdn }}/rear-bumper.jpg"><img src="{{ cdn }}/rear-bumper.jpg" alt="Rear of the car with plates removed, showing minor scuffs on the bumper" loading="lazy" style="width:100%;height:auto"></a><figcaption class="mm-footnote">Rear, as delivered: minor bumper scuffs.</figcaption></figure>
+</div>
+
+## Service history
+
+**[Full CARFAX report (PDF)]({{ "https://dlt23dunpqfwk.cloudfront.net/antfarm/miata/docs/carfax-2006-mx5-2026-12-13.pdf" }})** — no accidents or damage, clean title, 2 owners (same family), 18 service records, nearly all at McDonald Mazda North in Longmont.
+
+| Date | Miles | Work |
+|---|---:|---|
+| 07/2017 | 39,269 | Front brakes, brake fluid flush |
+| 12/2019 | 61,136 | Spark plugs, air filter, tires |
+| 2015–2026 | — | Oil and filter roughly yearly at McDonald Mazda North |
+| 11/17/2026 | 74,846 | Oil and filter, coolant flush, tire rotation |
+
+Not in the record: transmission oil, differential oil, timing chain or tensioner, clutch hydraulics.
+
+Thanks,
+Luis
