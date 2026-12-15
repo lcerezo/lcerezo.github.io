@@ -36,10 +36,12 @@ robots: noindex
 2. **Fluids as needed.** Oil and coolant done 11/17/2026. Brake fluid last flushed 2017. No record of transmission or differential (LSD) oil. Check clutch hydraulics and power steering.
 3. **Recommendations,** prioritized (now / soon / can wait), with rough costs.
 
+Per McDonald Mazda North: no deferred service on their records, and a heating concern was diagnosed and repaired at the most recent visit.
+
 ## Customer states
 
 - **No trouble codes** (DTCs) on an OBD-II scan.
-- **Wiring harness.** Previous owner said it was replaced; I see signs of rodent nesting, which may be why. No electrical gremlins or symptoms; drives fine and pulls strong. Please give the wiring a look.
+- **Wiring harness.** McDonald Mazda North replaced the front harness, and the emissions harness in Nov 2024; I see signs of rodent nesting, which may be why. No electrical gremlins or symptoms; drives fine and pulls strong. Please give the wiring a look.
 - **White powder** on the intake / air-flow sensor and on a bracket near the front frame, with rust beside it. What is it (road brine, rodent residue, repellent)? Clean if safe; check the rust.
 - **Coolant expansion tank** is yellowed, with residue at the cap and seams. Known weak point on this model. Inspect and recommend. If replacing: is OEM/OEM+ enough for spirited driving, or aluminum?
 - **Power steering pump** shows some seeping (photo below). Inspect and recommend.
