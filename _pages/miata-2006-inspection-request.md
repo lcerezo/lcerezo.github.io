@@ -72,6 +72,7 @@ Per McDonald Mazda North: no deferred service on their records, and a heating co
 
 | Date | Miles | Work (McDonald Mazda North unless noted) |
 |---|---:|---|
+| 12/22/2026 | 75,129 | Coolant expansion tank replaced with a Moroso 63779 aluminum tank (DIY, owner) |
 | 11/17/2026 | 74,846 | Coolant service, oil and filter, tire rotation, multi-point inspection |
 | 06/01/2026 | 74,281 | 4-wheel alignment, balance, 5k service |
 | 11/27/2024 | 72,428 | Concern diagnosed, fluid-leak repair, coolant service |
