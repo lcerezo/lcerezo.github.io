@@ -85,5 +85,7 @@ Per McDonald Mazda North: no deferred service on their records, and a heating co
 
 Not in the record: differential (LSD) oil, clutch hydraulics, power steering fluid, timing chain or tensioner.
 
+The car's ongoing log (drives, costs and every shop visit) lives at **[antfarm.systems/miata](https://antfarm.systems/miata/)**.
+
 Thanks,
 Luis
