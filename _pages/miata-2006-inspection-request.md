@@ -43,7 +43,7 @@ Per McDonald Mazda North: no deferred service on their records, and a heating co
 - **No trouble codes** (DTCs) on an OBD-II scan.
 - **Wiring harness.** McDonald Mazda North replaced the front harness, and the emissions harness in Nov 2024; I see signs of rodent nesting, which may be why. No electrical gremlins or symptoms; drives fine and pulls strong. Please give the wiring a look.
 - **White powder** on the intake / air-flow sensor and on a bracket near the front frame, with rust beside it. What is it (road brine, rodent residue, repellent)? Clean if safe; check the rust.
-- **Coolant expansion tank: replaced 12/22/2026** (75,129 mi). I swapped the yellowed OEM tank for a Moroso 63779 aluminum tank myself. Please check the install for leaks. Idling it afterward (roughly 20 minutes, heater on, 25°F outside) the OBD gauge read ~136°F, which is probably just the cold, but please confirm there's no air in the system and the thermostat is working.
+- **Coolant expansion tank: replaced 12/22/2026** (75,129 mi). I swapped the yellowed OEM tank for a Moroso 63779 aluminum tank myself and topped off with about 500 ml of genuine Mazda FL22 coolant. Please check the install for leaks. Idling it afterward (roughly 20 minutes, heater on, 25°F outside) the OBD gauge read ~136°F, which is probably just the cold, but please confirm there's no air in the system and the thermostat is working.
 - **Power steering pump** shows some seeping (photo below). Inspect and recommend.
 
 ## Questions
@@ -72,7 +72,7 @@ Per McDonald Mazda North: no deferred service on their records, and a heating co
 
 | Date | Miles | Work (McDonald Mazda North unless noted) |
 |---|---:|---|
-| 12/22/2026 | 75,129 | Coolant expansion tank replaced with a Moroso 63779 aluminum tank (DIY, owner) |
+| 12/22/2026 | 75,129 | Coolant expansion tank replaced with a Moroso 63779 aluminum tank; topped off with Mazda FL22 (DIY, owner) |
 | 11/17/2026 | 74,846 | Coolant service, oil and filter, tire rotation, multi-point inspection |
 | 06/01/2026 | 74,281 | 4-wheel alignment, balance, 5k service |
 | 11/27/2024 | 72,428 | Concern diagnosed, fluid-leak repair, coolant service |
