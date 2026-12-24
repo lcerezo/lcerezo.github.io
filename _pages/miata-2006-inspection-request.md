@@ -36,7 +36,7 @@ A post-purchase inspection. Change any fluids that are due, and tell me what els
 
 Oil and coolant were done in November. Brake and transmission fluid were done in January 2024. I can't find any record of the diff oil ever being changed.
 
-McDonald Mazda says they have no deferred work on file. They fixed a heater problem on the last visit.
+McDonald Mazda says they have no deferred work on file. Their service tech texted me that on the last visit "a heating concern was diagnosed and repaired," but I don't see it on their report.
 
 ## What I've noticed
 
