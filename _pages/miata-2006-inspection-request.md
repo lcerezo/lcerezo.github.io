@@ -16,7 +16,7 @@ robots: noindex
 
 <p class="mm-kicker">For Coyote Motors, Boulder · December 2026</p>
 <h1 class="mm-heading">2006 Mazda MX-5 Miata Grand Touring</h1>
-<p class="mm-sub">Hi all. I just bought this car and I'd like you to look it over. One family had it since new. <a href="#photos">Photos</a> and <a href="#service-history">service records</a> are at the bottom.</p>
+<p class="mm-sub">Hi all. I just bought this car and I'd like you to look it over. One family had it since new. <a href="#photos">Photos</a> and <a href="#service-history">service records</a> are at the bottom. I'm tracking what I am doing <a href="https://antfarm.systems/miata/">here</a>.</p>
 
 <div class="mm-subject">
   <p class="mm-subject-label">The car</p>
