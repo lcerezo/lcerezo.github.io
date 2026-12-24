@@ -74,7 +74,5 @@ I swapped the old coolant tank for a Moroso aluminum one and topped it off with 
 - [CARFAX](https://dlt23dunpqfwk.cloudfront.net/antfarm/miata/docs/carfax-2006-mx5-2026-12-13.pdf)
 - [McDonald Mazda records](https://dlt23dunpqfwk.cloudfront.net/antfarm/miata/docs/mcdonald-service-history-2026-12-15.pdf)
 
-I'm keeping a log of the car at [antfarm.systems/miata](https://antfarm.systems/miata/).
-
 Thanks,<br>
 Luis
