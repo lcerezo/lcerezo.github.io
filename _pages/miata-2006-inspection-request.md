@@ -42,9 +42,9 @@ Per McDonald Mazda North: no deferred service on their records, and a heating co
 
 - **No trouble codes** (DTCs) on an OBD-II scan.
 - **Wiring harness.** McDonald Mazda North replaced the front harness, and the emissions harness in Nov 2024; I see signs of rodent nesting, which may be why. No electrical gremlins or symptoms; drives fine and pulls strong. Please give the wiring a look.
-- **White powder** on the intake / air-flow sensor and on a bracket near the front frame, with rust beside it. What is it (road brine, rodent residue, repellent)? Clean if safe; check the rust.
+- **White powder** on the intake / air-flow sensor and on a bracket near the front frame, with rust beside it (marked 2 below). What is it (road brine, rodent residue, repellent)? Clean if safe; check the rust.
 - **Coolant expansion tank: replaced 12/22/2026** (75,129 mi). I swapped the yellowed OEM tank for a Moroso 63779 aluminum tank myself and topped off with about 500 ml of genuine Mazda FL22 coolant. Please check the install for leaks. Idling it afterward (roughly 20 minutes, heater on, 25°F outside) the OBD gauge read ~136°F, which is probably just the cold, but please confirm there's no air in the system and the thermostat is working.
-- **Power steering pump** shows some seeping (photo below). Inspect and recommend.
+- **Power steering pump** shows some seeping (photo below, marked 1). Inspect and recommend.
 
 ## Questions
 
@@ -55,6 +55,7 @@ Per McDonald Mazda North: no deferred service on their records, and a heating co
 ## Photos
 
 <div class="mm-gallery" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:1em 0 2em;">
+  <figure style="margin:0;grid-column:1/-1"><a href="{{ cdn }}/engine-bay-annotated.jpg"><img src="{{ cdn }}/engine-bay-annotated.jpg" alt="Overhead view of the engine bay with yellow arrows: 1 points to the power steering reservoir by the battery cover; two arrows marked 2 point to white powder at the driver-side rear of the bay and on the air-flow sensor at the intake" loading="lazy" style="width:100%;height:auto"></a><figcaption class="mm-footnote">Overview, 12/24/2026. <b>1</b>: power steering reservoir seeping. <b>2</b>: white powder (driver-side rear of the bay, and the air-flow sensor at the intake).</figcaption></figure>
   <figure style="margin:0"><a href="https://dlt23dunpqfwk.cloudfront.net/antfarm/miata-2006/old-coolant-tank.jpg"><img src="https://dlt23dunpqfwk.cloudfront.net/antfarm/miata-2006/old-coolant-tank.jpg" alt="The removed OEM coolant expansion tank on the garage floor, yellowed plastic with crusty residue at the cap neck" loading="lazy" style="width:100%;height:auto"></a><figcaption class="mm-footnote">The old OEM tank, removed 12/22/2026: yellowed, crust at the cap neck.</figcaption></figure>
   <figure style="margin:0"><a href="https://dlt23dunpqfwk.cloudfront.net/antfarm/miata-2006/moroso-tank-installed.jpg"><img src="https://dlt23dunpqfwk.cloudfront.net/antfarm/miata-2006/moroso-tank-installed.jpg" alt="The polished aluminum Moroso coolant expansion tank installed in the engine bay, next to the battery" loading="lazy" style="width:100%;height:auto"></a><figcaption class="mm-footnote">New Moroso aluminum tank, installed 12/22/2026.</figcaption></figure>
   <figure style="margin:0"><a href="https://dlt23dunpqfwk.cloudfront.net/antfarm/miata-2006/temp-check-idle.jpg"><img src="https://dlt23dunpqfwk.cloudfront.net/antfarm/miata-2006/temp-check-idle.jpg" alt="OBD-II gauges after 20 minutes idling with the heat on: 871 rpm, 136.4°F engine temperature, 14.1 volts" loading="lazy" style="width:100%;height:auto"></a><figcaption class="mm-footnote">After the swap: ~136°F idling with the heater on, 25°F outside.</figcaption></figure>
