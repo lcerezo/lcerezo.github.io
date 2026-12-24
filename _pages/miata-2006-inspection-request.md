@@ -30,9 +30,15 @@ robots: noindex
   </dl>
 </div>
 
+## Project goals
+
+This is my fun car. My plans are for canyon/mountain runs, fun group drives and cars and coffee type events. I don't want to track or autocross the car. 
+
+I'm going for OEM++: still feels like a factory car, just a bit better. 
+
 ## What I need
 
-A post-purchase inspection. Change any fluids that are due, and tell me what else needs doing, what can wait, and roughly what it costs.
+A post-purchase inspection. Change any fluids that are due, and tell me what else needs doing, what can wait, and roughly what it costs. I also have a few first items listed below.
 
 Oil and coolant were done in November. Brake and transmission fluid were done in January 2024. I can't find any record of the diff oil ever being changed.
 
@@ -48,13 +54,13 @@ There's white powder on the air flow sensor and at the back of the engine bay on
 
 The power steering reservoir is seeping.
 
-I swapped the old coolant tank for a Moroso aluminum one and topped it off with about 500 ml of FL22. Please check my work. It only got to about 136°F idling in the garage, but it was 25°F out.
+I swapped the old coolant tank for a Moroso aluminum one and topped it off with about 500 ml of FL22. It only got to about 136°F idling in the garage, but it was 25°F out. Inspect and advise. 
 
 ## Questions
 
-- How much to put in lowering springs? I want the lower "euro" look. Will the factory Bilsteins work with them?
-- How much to install Hella Supertone horns? It may be the biggest Miata, but it's still small on I-70. I need more power behind the meep meep.
-- Anything else you'd do?
+- How much to put in lowering springs? I want the lower "euro" look. Will the factory Bilsteins work with them? Are the factory bilsteins still in good condition? Inspect/advise
+- How much to install Hella Supertone horns? It may be the biggest Miata, but it's still small on I-70. I need more power behind the meep meep. 
+- Anything else you'd do? What are good first things to do with my goals?
 
 ## Photos
 
