@@ -23,7 +23,7 @@ robots: noindex
   <dl class="mm-subject-grid">
     <div><dt>Model</dt><dd>2006 MX-5 Grand Touring (NC1)</dd></div>
     <div><dt>Engine / gearbox</dt><dd>2.0L, 6-speed manual</dd></div>
-    <div><dt>Mileage</dt><dd>75,129 (12/22/2026)</dd></div>
+    <div><dt>Mileage</dt><dd>75,161 (12/25/2026)</dd></div>
     <div><dt>Color</dt><dd>Copper Red Mica / Saddle Tan leather</dd></div>
     <div><dt>Options</dt><dd>Suspension Package (limited-slip, Bilsteins) · Premium Package 2 (xenon HIDs, DSC/traction control, keyless entry)</dd></div>
     <div><dt>VIN</dt><dd class="mm-vin">JM1NC25F760110106</dd></div>
@@ -54,7 +54,7 @@ There's white powder on the air flow sensor and at the back of the engine bay on
 
 The power steering reservoir is seeping.
 
-I swapped the old coolant tank for a Moroso aluminum one and topped it off with about 500 ml of FL22. It only got to about 136°F idling in the garage, but it was 25°F out. Inspect and advise. 
+I swapped the old coolant tank for a Moroso aluminum one and topped it off with about 500 ml of FL22. Idling in the garage it only got to about 136°F at 25°F out, but on a drive on 12/25 it held around 170 and peaked at 190. Inspect and advise. 
 
 ## Questions
 
